@@ -13,18 +13,24 @@ public class SimpleBot {
         test();
 
     }
-
+    // Function that greets users, according to the names they have provided
     static void greet(String assistantName, String birthYear) {
         System.out.println("Hello! My name is " + assistantName + ".");
         System.out.println("I was created in " + birthYear + ".");
         System.out.println("Please, remind me your name.");
     }
-
+   // A function to  get the user's name that will be userd by manisbot to greet them
     static void remindName() {
         String name = scanner.nextLine();
         System.out.println("What a great name you have, " + name + "!");
     }
 
+    /**CHINESE REMINDER THEOREM
+     * This is te formula I used here to calculate the age of the user
+     * by  getting the reminders of their actual ages divdierd by /3,5,7
+     * and follow the following pattern:
+     * age = (remainder3 * 70 + remainder5 * 21 + remainder7 * 15) % 105
+     */
     static void guessAge() {
         System.out.println("Let me guess your age.");
         System.out.println("Enter remainders of dividing your age by 3, 5 and 7.");
@@ -59,11 +65,14 @@ public class SimpleBot {
             choice = scanner.nextInt();
         }
         if (choice == 3){
+            /*calling end method to print the congratulatory message
+            since the right answer has been chosen
+            */
             end();
         }
 
     }
-
+    //
     static void end() {
         System.out.println("Congratulations, have a nice day!"); // Do not change this text
     }
